@@ -1,6 +1,6 @@
 > Dersteki özgün geliştirme notlarıdır. Güncel yerel kurulum için [README](../README.md) dosyasını izleyin.
 
-# Kütüphane Ödünç ve Envanter Yönetim Sistemi (BTÖ-303 Ara Uygulama)
+# Kütüphane Ödünç ve Envanter Yönetim Sistemi (BTÖ-303)
 
 Bu proje, BTÖ-303 dersi kapsamında geliştirilmiş; modern, güvenilir ve konsept tabanlı bir **Kütüphane Ödünç ve Envanter Yönetim Sistemi** web uygulamasıdır.
 

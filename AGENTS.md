@@ -1,4 +1,4 @@
-# Ajan Kuralları (BTÖ-303 Ara Uygulama)
+# Ajan Kuralları (BTÖ-303)
 
 - Bu proje, konsepte dayalı bir Laravel CRUD uygulamasıdır; konsept README.md başında yazılıdır.
 - Önce plan çıkar, planı kullanıcıya göster, onaydan sonra kod yaz.

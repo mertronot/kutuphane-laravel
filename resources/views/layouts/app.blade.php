@@ -662,7 +662,7 @@
     </main>
 
     <footer class="footer">
-        <p>BTÖ-303 Ara Uygulama: Konsept Tabanlı Laravel CRUD Projesi &bull; Kütüphane Ödünç Sistemi &copy; 2026</p>
+        <p>BTÖ-303: Konsept Tabanlı Laravel CRUD Projesi &bull; Kütüphane Ödünç Sistemi &copy; 2026</p>
     </footer>
 </body>
 </html>

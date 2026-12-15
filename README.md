@@ -1,6 +1,6 @@
 # Kütüphane yönetimi · Laravel
 
-**BTÖ-303 · Ara uygulama 1** · [Ders yönergesi](26-27-bto-303-ara-uygulama-1.md) · [Ders notları](docs/ders-notlari.md)
+**BTÖ-303** · [Ders yönergesi](ders-yonergesi.md) · [Ders notları](docs/ders-notlari.md)
 
 Kitap, üye ve kategori kayıtlarını yönetin. Ödünç verme ve iade işlemlerinin stoklara etkisini panelden izleyin.
 
@@ -9,8 +9,8 @@ Kitap, üye ve kategori kayıtlarını yönetin. Ödünç verme ve iade işlemle
 Git, PHP 8.2 veya üzeri, Composer 2 ve PDO SQLite eklentisi gerekir. Aşağıdaki komutları yeni bir klasör oluşturabileceğiniz bir terminalde çalıştırın.
 
 ```bash
-git clone https://github.com/mertronot/bto303-ara-1.git
-cd bto303-ara-1
+git clone https://github.com/mertronot/kutuphane-laravel.git
+cd kutuphane-laravel
 composer install
 php -r "if (!file_exists('.env')) copy('.env.example', '.env');"
 php artisan key:generate
