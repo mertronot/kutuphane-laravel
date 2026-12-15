@@ -2,7 +2,7 @@
 
 **BTÖ-303** · [Ders yönergesi](ders-yonergesi.md) · [Ders notları](docs/ders-notlari.md)
 
-Kitap, üye ve kategori kayıtlarını yönetin. Ödünç verme ve iade işlemlerinin stoklara etkisini panelden izleyin.
+Kütüphane Yönetimi, kitap envanteri, üyelik ve ödünç işlemleri için Laravel tabanlı bir web uygulamasıdır. Yetkili kullanıcılar kitap, kategori ve üye kayıtlarını yönetebilir. Sistem, ödünç verme ve iade işlemlerinde stok miktarını günceller ve teslim tarihi geçen kitapları yönetim panelinde gösterir.
 
 ## İlk kurulum
 
@@ -21,7 +21,7 @@ php artisan serve
 
 [Uygulamayı localhost üzerinde açın](http://localhost:8000). Sunucuyu durdurmak için **Ctrl+C** kullanın. Sonraki açılışlarda proje klasöründe yalnızca `php artisan serve` çalıştırın.
 
-## İlk deneme
+## Kullanım
 
 Örnek yönetici hesabı için `admin@bto303.edu.tr` ve `admin123` kullanın. Bu bilgiler yalnızca yerel örnek verilere aittir. Kayıtlar `database/database.sqlite` dosyasındadır. Testleri `php artisan test` ile çalıştırabilirsiniz.
 
@@ -37,4 +37,4 @@ php artisan serve
 
 ---
 
-Bu örnek, derste öğretmen bilgisayarında yapay zekâ desteğiyle geliştirildi. Ders yönergesi özgün ödev koşullarını içerir. Bu sürüm tek bilgisayarda yerel kullanım içindir. Bulut kurulumu gerekmez. Gerçek kişisel verileri ve gizli anahtarları depoya eklemeyin.
+Bu sürüm, bulut hizmeti yapılandırması gerektirmeden yerel ortamda çalışır. Kişisel veriler ve gizli anahtarlar sürüm kontrolü dışında tutulmalıdır.
